@@ -15,7 +15,7 @@ Supabase · Azure · GCP · Docker · CI/CD
 
 **Tibbna** — Hospital EHR platform. Nine modules behind a
 unified REST API over dual PostgreSQL databases. Row-level security, RBAC and
-multi-tenant isolation at the database layer. Built solo.
+multi-tenant isolation at the database layer. I built the ERP, HR, inventory and openEHR parts.
 
 **PrisRadar** — Construction price intelligence for the
 Swedish market. Automated collection pipeline, Next.js, Python/Playwright,
