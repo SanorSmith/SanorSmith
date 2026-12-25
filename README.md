@@ -9,7 +9,7 @@ ICD-10 · RxNorm · HL7 v2 · DICOM/PACS
 **Stack:** TypeScript · React · Next.js · Node.js · Python · PostgreSQL ·
 Supabase · Azure · GCP · Docker · CI/CD
 
-**Certifications:** Azure AZ-104 · AZ-900 · AI-900 · DP-203 · CompTIA Network+
+**Certifications:** CompTIA Network+ (in progress, exam planned January 2027)
 
 ---
 
